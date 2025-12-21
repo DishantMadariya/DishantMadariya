@@ -1,5 +1,17 @@
 # 💫 About Me:
-🔭 Hi, I'm Dishant Madariya – a passionate Full-Stack Developer with 3+ years of professional experience building scalable web applications, SaaS platforms, and custom WordPress solutions that make an impact.<br>💻 What I Do:<br>I specialize in the MERN Stack (MongoDB, Express, React, Node.js) and WordPress plugin & theme development, helping businesses create powerful, scalable, and user-friendly digital products that drive real growth.<br>✨ My Approach:<br>I'm committed to delivering high-quality, user-focused solutions with clean, maintainable code. Whether it's crafting custom WordPress plugins, developing robust MERN Stack applications, or architecting cloud-based solutions, I bring technical excellence and creative problem-solving to every project.<br>🚀 What Drives Me:<br>I'm a proactive innovator who believes in continuous learning and staying ahead of the tech curve. My goal? To transform your business challenges into elegant digital solutions that enhance user experiences and fuel growth.<br>💡 Let's build something amazing together!<br>👯 I’m looking to collaborate on building scalable, modular, and AI-enhanced SaaS architecture with modern frontend experiences. Working on creating intelligent, high-performance systems that seamlessly blend backend efficiency with user-centric design.<br>🌱 I’m currently learning AI tools and technologies to improve development productivity and reduce development time through intelligent automation.
+🔭 Hi, I'm Dishant Madariya – a passionate Full-Stack Developer with 3+ years of professional experience building scalable web applications, SaaS platforms, and custom WordPress solutions that make an impact.<br>
+
+💻 What I Do:<br>I specialize in the MERN Stack (MongoDB, Express, React, Node.js) and WordPress plugin & theme development, helping businesses create powerful, scalable, and user-friendly digital products that drive real growth.<br>
+
+✨ My Approach:<br>I'm committed to delivering high-quality, user-focused solutions with clean, maintainable code. Whether it's crafting custom WordPress plugins, developing robust MERN Stack applications, or architecting cloud-based solutions, I bring technical excellence and creative problem-solving to every project.<br>
+
+🚀 What Drives Me:<br>I'm a proactive innovator who believes in continuous learning and staying ahead of the tech curve. My goal? To transform your business challenges into elegant digital solutions that enhance user experiences and fuel growth.<br>
+
+💡 Let's build something amazing together!<br>
+
+👯 I’m looking to collaborate on building scalable, modular, and AI-enhanced SaaS architecture with modern frontend experiences. Working on creating intelligent, high-performance systems that seamlessly blend backend efficiency with user-centric design.<br>
+
+🌱 I’m currently learning AI tools and technologies to improve development productivity and reduce development time through intelligent automation.
 
 
 ## 🌐 Socials:
