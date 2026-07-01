@@ -1,31 +1,68 @@
-# 💫 About Me:
-🔭 Hi, I'm Dishant Madariya – a passionate Full-Stack Developer with 3+ years of professional experience building scalable web applications, SaaS platforms, and custom WordPress solutions that make an impact.<br>
+# 💫 About Me
 
-💻 What I Do:<br>I specialize in the MERN Stack (MongoDB, Express, React, Node.js) and WordPress plugin & theme development, helping businesses create powerful, scalable, and user-friendly digital products that drive real growth.<br>
+👋 Hi, I'm **Dishant Madariya** — a Senior MERN Stack Developer with 4.5+ years of experience building scalable SaaS platforms, enterprise web applications, and business-focused digital solutions.
 
-✨ My Approach:<br>I'm committed to delivering high-quality, user-focused solutions with clean, maintainable code. Whether it's crafting custom WordPress plugins, developing robust MERN Stack applications, or architecting cloud-based solutions, I bring technical excellence and creative problem-solving to every project.<br>
+I specialize in designing and developing modern applications using **MongoDB, Express.js, React/Next.js, and Node.js**, with a strong focus on performance, scalability, maintainability, and exceptional user experience.
 
-🚀 What Drives Me:<br>I'm a proactive innovator who believes in continuous learning and staying ahead of the tech curve. My goal? To transform your business challenges into elegant digital solutions that enhance user experiences and fuel growth.<br>
+## 🚀 What I Do
 
-💡 Let's build something amazing together!<br>
+My role extends beyond software development. I work directly with clients and business owners to understand their business processes, identify operational challenges, and transform ideas into scalable digital products.
 
-👯 I’m looking to collaborate on building scalable, modular, and AI-enhanced SaaS architecture with modern frontend experiences. Working on creating intelligent, high-performance systems that seamlessly blend backend efficiency with user-centric design.<br>
+From requirement gathering and solution architecture to development, deployment, and long-term product growth, I take ownership of the complete software development lifecycle.
 
-🌱 I’m currently learning AI tools and technologies to improve development productivity and reduce development time through intelligent automation.
+## 💼 Professional Experience
 
+### Lead MERN Stack Developer — Iqonic Design (2021 – 2023)
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/diSHudo) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/dishantmadariya._) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/dishantmadariya) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:contact.dishantpatel@gmail.com) 
+* Led the development of the MERN implementation of the KiviCare Clinic Management System.
+* Re-engineered the existing WordPress/Laravel product into a modern MERN architecture.
+* Owned system architecture, business logic, API design, database architecture, deployment strategy, and technical planning.
+* Successfully delivered the complete implementation within an aggressive one-month timeline.
 
-# 💻 Tech Stack:
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=flat&logo=php&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=flat&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat&logo=vercel&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat&logo=amazon-aws&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=flat&logo=render&logoColor=white) ![Ant-Design](https://img.shields.io/badge/-AntDesign-%230170FE?style=flat&logo=ant-design&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=flat&logo=bootstrap&logoColor=white) ![Chakra](https://img.shields.io/badge/chakra-%234ED1C5.svg?style=flat&logo=chakraui&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=flat&logo=chart.js&logoColor=white) ![Context-API](https://img.shields.io/badge/Context--Api-000000?style=flat&logo=react) ![DaisyUI](https://img.shields.io/badge/daisyui-5A0EF8?style=flat&logo=daisyui&logoColor=white) ![EJS](https://img.shields.io/badge/ejs-%23B4CA65.svg?style=flat&logo=ejs&logoColor=black) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=flat&logo=express&logoColor=%2361DAFB) ![Gutenberg](https://img.shields.io/badge/gutenberg-%23077CB2.svg?style=flat&logo=gutenberg&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=flat&logo=jquery&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=flat&logo=JSON%20web%20tokens) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=flat&logo=npm&logoColor=white) ![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=flat&logo=mui&logoColor=white) ![Less](https://img.shields.io/badge/less-2B4C80?style=flat&logo=less&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=flat&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=flat&logo=nodemon&logoColor=%BBDEAD) ![Radix UI](https://img.shields.io/badge/radix%20ui-161618.svg?style=flat&logo=radix-ui&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=flat&logo=react%20query&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=flat&logo=react-router&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=flat&logo=reacthookform&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=flat&logo=redux&logoColor=white) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=flat&logo=SASS&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=flat&logo=socket.io&badgeColor=010101) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat&logo=tailwind-css&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=flat&logo=three.js&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=flat&logo=vite&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=flat&logo=vuedotjs&logoColor=%234FC08D) ![Web3.js](https://img.shields.io/badge/web3.js-F16822?style=flat&logo=web3.js&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=flat&logo=WordPress&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=flat&logo=apache&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=flat&logo=microsoft%20sql%20server&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=flat&logo=firebase&logoColor=ffcd34) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=flat&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=flat&logo=redis&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white) ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=flat&logo=jest&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=flat&logo=firefox&logoColor=#FF7139) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white) ![ESLint](https://img.shields.io/badge/ESLint-4B3263?style=flat&logo=eslint&logoColor=white) ![ElasticSearch](https://img.shields.io/badge/-ElasticSearch-005571?style=flat&logo=elasticsearch) ![FFmpeg](https://shields.io/badge/FFmpeg-%23171717.svg?logo=ffmpeg&style=flat&labelColor=171717&logoColor=5cb85c) ![Prettier](https://img.shields.io/badge/prettier-%23F7B93E.svg?style=flat&logo=prettier&logoColor=black) ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=flat&logo=Twilio&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=flat&logo=Trello&logoColor=white)
+### Senior MERN Stack Developer & Technical Consultant — Cosmic Info Solution (2023 – Present)
 
+* Lead end-to-end development of enterprise web applications.
+* Collaborate directly with clients to understand business requirements and operational workflows.
+* Recommend technology solutions that improve business efficiency and digital growth.
+* Design scalable software architecture, project roadmaps, databases, and APIs.
+* Manage deployment, infrastructure, performance optimization, and production support.
 
-### ✍️ Dev Quote
-> **"First, solve the problem. Then, write the code."**  
-> — *John Johnson*
+## 💡 My Expertise
+
+* Full-Stack MERN Development
+* Solution Architecture
+* SaaS Product Development
+* REST API & GraphQL Development
+* Client Requirement Analysis
+* Business Process Consulting
+* Performance Optimization
+* Authentication & Security
+* Database Design
+* Cloud & VPS Deployment
+* Docker, PM2 & Nginx
+* Third-Party Integrations
+* Technical Leadership
+
+## 🌱 Currently Exploring
+
+* AI-powered development workflows
+* Intelligent automation for software engineering
+* Scalable SaaS architecture
+* Modern system design patterns
+* Performance optimization techniques
+
+## 🤝 Let's Connect
+
+I'm always interested in collaborating on innovative products, enterprise applications, healthcare solutions, and scalable SaaS platforms.
+
+Let's build software that solves real business problems and creates meaningful impact.
 
 ---
-[![](https://visitcount.itsvg.in/api?id=DishantMadariya&icon=0&color=1)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🌐 Connect With Me
+
+* 📧 Email: [contact.dishantpatel@gmail.com](mailto:contact.dishantpatel@gmail.com)
+* 📷 Instagram: https://instagram.com/dishantmadariya._
+* 🌐 Portfolio: https://port-folio-three-teal.vercel.app
+
+> **"First, solve the problem. Then, write the code."** — John Johnson
