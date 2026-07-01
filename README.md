@@ -1,6 +1,6 @@
 # 💫 About Me
 
-👋 Hi, I'm **Dishant Madariya** — a Senior MERN Stack Developer with 4.5+ years of experience building scalable SaaS platforms, enterprise web applications, and business-focused digital solutions.
+👋 Hi, I'm **Dishant Madariya** - a Senior MERN Stack Developer with 4.5+ years of experience building scalable SaaS platforms, enterprise web applications, and business-focused digital solutions.
 
 I specialize in designing and developing modern applications using **MongoDB, Express.js, React/Next.js, and Node.js**, with a strong focus on performance, scalability, maintainability, and exceptional user experience.
 
@@ -12,14 +12,14 @@ From requirement gathering and solution architecture to development, deployment,
 
 ## 💼 Professional Experience
 
-### Lead MERN Stack Developer — Iqonic Design (2021 – 2023)
+### Lead MERN Stack Developer - Iqonic Design (2021 – 2023)
 
 * Led the development of the MERN implementation of the KiviCare Clinic Management System.
 * Re-engineered the existing WordPress/Laravel product into a modern MERN architecture.
 * Owned system architecture, business logic, API design, database architecture, deployment strategy, and technical planning.
 * Successfully delivered the complete implementation within an aggressive one-month timeline.
 
-### Senior MERN Stack Developer & Technical Consultant — Cosmic Info Solution (2023 – Present)
+### Senior MERN Stack Developer & Technical Consultant - Cosmic Info Solution (2023 – Present)
 
 * Lead end-to-end development of enterprise web applications.
 * Collaborate directly with clients to understand business requirements and operational workflows.
