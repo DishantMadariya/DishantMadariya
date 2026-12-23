@@ -1,6 +1,6 @@
 # 💫 About Me
 
-👋 Hi, I'm **Dishant Madariya** - a Senior MERN Stack Developer with 4.5+ years of experience building scalable SaaS platforms, enterprise web applications, and business-focused digital solutions.
+👋 Hi, I'm **Dishant Madariya** - a Senior MERN Stack Developer with 2.5+ years of experience building scalable SaaS platforms, enterprise web applications, and business-focused digital solutions.
 
 I specialize in designing and developing modern applications using **MongoDB, Express.js, React/Next.js, and Node.js**, with a strong focus on performance, scalability, maintainability, and exceptional user experience.
 
